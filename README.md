@@ -1,8 +1,8 @@
 # Cyphejor
 
-[![License GPL 3](https://img.shields.io/badge/license-GPL_3-green.svg)](http://www.gnu.org/licenses/gpl-3.0.txt)
+[![License GPL 3](https://img.shields.io/badge/license-GPL_3-green.svg)](https://www.gnu.org/licenses/gpl-3.0.txt)
 [![MELPA](https://melpa.org/packages/cyphejor-badge.svg)](https://melpa.org/#/cyphejor)
-[![CI](https://github.com/mrkkrp/cyphejor/actions/workflows/ci.yaml/badge.svg)](https://github.com/mrkkrp/cyphejor/actions/workflows/ci.yaml)
+[![MELPA Stable](https://stable.melpa.org/packages/cyphejor-badge.svg)](https://stable.melpa.org/#/cyphejor)
 
 This package shortens major mode names by using a set of user-defined rules.
 
